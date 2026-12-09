@@ -2,7 +2,7 @@
 
 ## Windows 下載
 
-[下載 0.5.4 Windows 分享包](https://github.com/jack7534/jackflip-auction-helper/releases/download/untagged-72d485ae306127e5a6c3/JackFlip-Auction-Helper-0.5.4-Windows.zip)
+[下載 0.5.4 Windows 分享包](https://github.com/jack7534/jackflip-auction-helper/releases/download/v0.5.4/JackFlip-Auction-Helper-0.5.4-Windows.zip)
 
 1. 解壓縮，開啟「拍賣助手.exe」。
 2. 第一次使用選自己的 Wow.exe，按安裝，再依提示重新啟動遊戲。
