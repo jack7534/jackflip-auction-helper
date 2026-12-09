@@ -1,19 +1,21 @@
-# 拍賣場高手｜工匠好物
+# 拍賣場高手｜令狀與木箱
 
 ## Windows 下載
 
-[下載 0.5.4.1 Windows 分享包](https://github.com/jack7534/jackflip-auction-helper/releases/download/v0.5.4.1/JackFlip-Auction-Helper-0.5.4.1-Windows.zip)
+[下載 0.5.5 Windows 分享包](https://github.com/jack7534/jackflip-auction-helper/releases/download/v0.5.5/JackFlip-Auction-Helper-0.5.5-Windows.zip)
 
 1. 解壓縮，開啟「拍賣助手.exe」。
 2. 第一次使用選自己的 Wow.exe，按安裝，再依提示重新啟動遊戲。
 3. 開拍賣場、啟用連動，填價格區間，搜尋後按「買一組」。
 
-每次只買一組。搜尋不付款，成交證據不足時保留紀錄，不重送購買。F12 可暫停。
+木箱：30種箱子、96種裝法，選「木箱繳交」→價格區間→搜尋→補一箱。比較全部素材的缺少數量與總價，只補一箱最省的一種。預設不買空木箱。
+
+工匠令狀每次只買一組。搜尋不付款，成交證據不足時保留紀錄，不重送購買。F12 可暫停。
 
 適用 Windows 10/11 與目前魔獸世界永恆版相容客戶端，無須安裝 Python。
 
-291 項測試及獨立中文路徑安裝自測通過；尚未在另一台實體電腦完成真實購買驗證。
+311 項測試及獨立中文路徑安裝自測通過；木箱功能尚未進行遊戲內實際付款測試。
 
 分享包不含帳密、使用者設定或交易紀錄。
 
-SHA-256：`27d9bbfd1b217eed24342888e5dce34e9dd3b732f991f3efd221da8b8b911acc`
+SHA-256：`27fda8d779647634d0f3c1c5963a69a3294bc0bb09d64153909c3ce22a8e16dd`
